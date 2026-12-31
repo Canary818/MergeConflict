@@ -154,8 +154,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 607, y: -307.01}
-  m_SizeDelta: {x: 375.66, y: 124.9874}
+  m_AnchoredPosition: {x: 607, y: -311.15}
+  m_SizeDelta: {x: 306.31, y: 84.0034}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &57873178
 MonoBehaviour:
@@ -1643,8 +1643,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -37.144836, y: -392.695}
-  m_SizeDelta: {x: 1003.3496, y: 247.0865}
+  m_AnchoredPosition: {x: -59.825, y: -390.1958}
+  m_SizeDelta: {x: 957.99, y: 242.0881}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &955237314
 GameObject:
