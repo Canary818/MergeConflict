@@ -43,23 +43,23 @@ MALTHUS: George! It is a pleasure to make your acquaintance.
 MALTHUS: As Albert's son, you must be quite the programming prodigy!
 MALTHUS: I'm sure you take after your father, with his genius building him quite the fortune.
 GEORGE: Um about that.
-MALTHUS: ...Oh. Oh dear. It seems your programming skills are rather. Lackluster, for lack of a better word.
+MALTHUS: ...Oh. Oh dear. It seems your programming skills are rather. Oh, it makes me sad.
 GEORGE: Ouch.
-MALTHUS: But it is true! You yourself are anxious about your software development project, no?
+MALTHUS: But it's true! You are anxious about your software development project, no?
 GEORGE: How did you know?
 MALTHUS: I'm psychic!
 GEORGE: Sure.
-MALTHUS: Anyway, it seems that you are facing quite the conundrum!
+MALTHUS: Anyway, it seems that you're in quite the pickle!
 MALTHUS: Your project is due in 2 days, and it does not even work!
 MALTHUS: Don't you wish you could start over from the beginning?
 MALTHUS: Say, what would you do if you could go back in time to the start of this project?
 GEORGE: If I could go back to the beginning...
 
-* I would start earlier.
+* Start earlier
 -> EARLIER
-* I would work on an easier part of the project.
+* Work on easier part
 -> EASIER
-* I would ask for help.
+* Ask for help
 -> HELP
 
 === EARLIER ===
@@ -96,7 +96,7 @@ MALTHUS: Make everything as you please?
 GEORGE: What are you talking about?
 MALTHUS: But you can, George! You can write yourself a new outcome!
 GEORGE: What?
-MALTHUS: ... How do you think your father made so many business deals at once?
+MALTHUS: ... How do you think your father made so many business deals in such a short period of time?
 GEORGE: ...
 MALTHUS: Why do you think I, the being in your father's computer, is talking about controlling time? Creating different outcomes? 
 MALTHUS: Merging them all back together into your singular Magnum Opus of a timeline?

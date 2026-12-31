@@ -16,8 +16,6 @@ public class DialogueManager : MonoBehaviour
     //Runtime Vars
     public bool isTypeWriterRunning = false;
     public bool IsDialogueRunning = false;
-    private List<string> subStrings = new();
-    private int currentSubStringIndex = 0;
     private string stringCurrentlyBeingTypewritten;
 
     //Tuning Vars
@@ -41,7 +39,6 @@ public class DialogueManager : MonoBehaviour
     {
         IsDialogueRunning = true;
         currentStory = new Story(inkjson.text);
-        //dialogueCurrentlyPlaying = true;
         
         ContinueStory();
     }
@@ -58,7 +55,6 @@ public class DialogueManager : MonoBehaviour
             yield return new WaitForSeconds(typeWriterDelayBetweenChars);
         }
         isTypeWriterRunning = false;
-        currentSubStringIndex++;
     }
 
     private void Update()
@@ -98,12 +94,12 @@ public class DialogueManager : MonoBehaviour
     private void CreateChoices()
     {
         int i = 0;
-        foreach (TextMeshProUGUI text in choiceTexts)
+
+        for (i = 0; i < currentStory.currentChoices.Count; i++)
         {
             choices[i].SetActive(true);
             List<Choice> currentChoices = currentStory.currentChoices;
-            text.text = currentChoices[i].text;
-            i++;
+            choiceTexts[i].text = currentChoices[i].text;
         }
     }
 
